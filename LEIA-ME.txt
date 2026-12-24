@@ -9,9 +9,9 @@ Arquivos para colocar na raiz do repositório GitHub:
 - LEIA-ME.txt: estas instruções.
 
 ANTES DE PUBLICAR:
-1. Abra privacy.html e termos.html.
-2. Substitua [INSIRA AQUI UM E-MAIL DE CONTATO VÁLIDO ANTES DE PUBLICAR] por um e-mail que você possa receber.
-3. Salve os dois arquivos.
+1. O e-mail de contato foi preenchido como calculae.contato@gmail.com.
+2. Antes de publicar, confirme que esse é exatamente o endereço criado e que você consegue receber mensagens nele.
+3. Se o endereço for diferente, substitua-o em privacy.html e termos.html antes do envio.
 
 COMO ATUALIZAR O GITHUB:
 1. Extraia o arquivo ZIP.
