@@ -1,0 +1,16 @@
+CALCULAÊ — MVP 1
+
+Conteúdo:
+- index.html: aplicativo web responsivo com 8 ferramentas.
+- manifest.webmanifest e sw.js: base para instalação como PWA em Android.
+
+Como testar:
+1. Extraia o ZIP.
+2. Abra index.html no navegador para testar as calculadoras.
+3. Para instalar como aplicativo, publique os arquivos em uma hospedagem HTTPS (por exemplo, GitHub Pages) e abra o endereço no Chrome Android.
+4. No Chrome, use o menu ⋮ > Instalar app / Adicionar à tela inicial.
+
+Observações:
+- Esta é uma primeira versão funcional, sem anúncios ativos e sem cobrança integrada.
+- Para monetizar, será necessário configurar uma conta de anúncios e um meio de pagamento/assinatura, respeitando aprovação, políticas e requisitos das plataformas.
+- Os cálculos são estimativas simples; validar regras e textos antes de publicar.
