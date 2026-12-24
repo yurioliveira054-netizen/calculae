@@ -1,16 +1,30 @@
-CALCULAÊ — MVP 1
+CALCULAÊ — VERSÃO 2 (PREPARAÇÃO PARA MONETIZAÇÃO)
 
-Conteúdo:
-- index.html: aplicativo web responsivo com 8 ferramentas.
-- manifest.webmanifest e sw.js: base para instalação como PWA em Android.
+Arquivos para colocar na raiz do repositório GitHub:
+- index.html: aplicativo com as 8 ferramentas, explicações e links legais.
+- manifest.webmanifest: dados para instalação como PWA.
+- sw.js: cache atualizado dos arquivos e páginas legais.
+- privacy.html: Política de Privacidade.
+- termos.html: Termos de Uso.
+- LEIA-ME.txt: estas instruções.
 
-Como testar:
-1. Extraia o ZIP.
-2. Abra index.html no navegador para testar as calculadoras.
-3. Para instalar como aplicativo, publique os arquivos em uma hospedagem HTTPS (por exemplo, GitHub Pages) e abra o endereço no Chrome Android.
-4. No Chrome, use o menu ⋮ > Instalar app / Adicionar à tela inicial.
+ANTES DE PUBLICAR:
+1. Abra privacy.html e termos.html.
+2. Substitua [INSIRA AQUI UM E-MAIL DE CONTATO VÁLIDO ANTES DE PUBLICAR] por um e-mail que você possa receber.
+3. Salve os dois arquivos.
 
-Observações:
-- Esta é uma primeira versão funcional, sem anúncios ativos e sem cobrança integrada.
-- Para monetizar, será necessário configurar uma conta de anúncios e um meio de pagamento/assinatura, respeitando aprovação, políticas e requisitos das plataformas.
-- Os cálculos são estimativas simples; validar regras e textos antes de publicar.
+COMO ATUALIZAR O GITHUB:
+1. Extraia o arquivo ZIP.
+2. Abra o repositório calculae e clique em Add file > Upload files.
+3. Envie os 6 arquivos desta pasta para a raiz do repositório.
+4. Confirme o commit. Os arquivos index.html e sw.js existentes serão atualizados; privacy.html e termos.html serão adicionados.
+5. Aguarde o GitHub Pages atualizar e abra o site. Se o navegador mostrar a versão antiga, atualize a página ou limpe o cache do site.
+
+MONETIZAÇÃO:
+- Ainda NÃO há anúncios ativos nem código do AdSense incluído.
+- Não crie nem invente um ads.txt sem o identificador de editor fornecido pelo AdSense.
+- Para exibir anúncios, será necessário criar/configurar uma conta, inserir o código fornecido pelo Google e aguardar a aprovação do site.
+- A versão Premium e pagamentos ainda não estão implementados. Precisam de um provedor de pagamento e regras claras antes de serem ativados.
+
+IMPORTANTE:
+As páginas legais são um modelo inicial. Confirme o e-mail de contato e revise os textos para refletirem os serviços efetivamente usados. Atualize a Política de Privacidade antes de integrar publicidade, métricas, cadastro ou pagamentos.
